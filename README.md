@@ -1,52 +1,53 @@
-# Oi, eu sou o Matheus 👋
+# Olá, eu sou o Matheus Dutra 👋
 
-Estudante de **Desenvolvimento de Software Multiplataforma** na **FATEC Cotia** (2025–2027), com foco em desenvolvimento web e full-stack. Estou em busca de estágio para aplicar o que venho aprendendo em front-end, back-end, mobile e infraestrutura.
+Estudante de **Desenvolvimento de Software Multiplataforma** na **FATEC Cotia** (5º de 6 semestres · noturno) e **Técnico em Desenvolvimento de Sistemas** pela **ETEC Uirapuru** (2024).
 
-📍 São Paulo, SP
-🎓 Técnico em Desenvolvimento de Sistemas (ETEC, 2024)
-🌱 Interesse crescente em DevOps, dados e cloud
+Estou em busca de estágio em **Suporte de TI** ou **Desenvolvimento Full-Stack**, com disponibilidade imediata no período da manhã e tarde.
+
+- 📍 São Paulo, SP
+- 🎓 FATEC Cotia (2025–2027) · ETEC Uirapuru (2024)
+- 💡 Foco atual: sistemas web full-stack, APIs REST, bancos de dados relacionais, fluxos de chamados (Service Desk) e documentação técnica
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Tecnologias e Ferramentas
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+**Principais (projetos):**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-**Testes:** Vitest e Testcontainers
-**Mobile:** Android (Kotlin), Room, Firebase/Firestore e Retrofit
-**Infra:** Docker, Terraform e Ansible (estudando)
+**Qualidade & Documentação:** Vitest, Testcontainers, Docker Compose, Docusaurus, REST (HATEOAS/HAL, RFC 7807)
+
+**Base acadêmica (disciplinas e estudos):** Java, Python, PostgreSQL, Express, Android (Kotlin), Firebase, Retrofit
 
 ---
 
-## 🚀 Destaques
+## 🚀 Projetos em Destaque
 
-### Projeto Workflow — FATEC Cotia
-Sistema acadêmico desenvolvido em equipe de 5 pessoas (back-end com Fastify + Prisma + MySQL e front-end com Next.js).
+### WorkFlow FATEC — Portal de Atendimento e Chamados
+Portal acadêmico desenvolvido em equipe (5 pessoas) na FATEC Cotia para centralizar solicitações e chamados internos, substituindo o fluxo informal via WhatsApp.
 
-- Líder técnico da refatoração da API para **REST nível 3 de Richardson com HATEOAS** (formato HAL), erros no padrão RFC 7807 e paginação por links, incluindo a adaptação do front-end.
-- Responsável pelos módulos de **chamados** e **mensagens** e pela documentação da API REST.
-- Testes unitários com **Vitest** e testes de integração com **Testcontainers** (MySQL em Docker).
+- **Minha atuação:** líder técnico da refatoração da API (**Fastify + Prisma + MySQL**) para **REST nível 3 com HATEOAS (HAL)**, padronização de erros (**RFC 7807**) e paginação por links, além da adaptação do front-end (**Next.js**).
+- **Módulos & Documentação:** desenvolvimento dos módulos de **chamados e mensagens**, apoio na reestruturação da autenticação **JWT** em equipe e contribuição na documentação técnica em **Docusaurus**.
+- **Escala do projeto:** 59 endpoints, ambiente com **Docker Compose** e 956 testes automatizados (**Vitest** e **Testcontainers**).
 
-🔗 [Back-end](https://github.com/4dsm2026/backend_fatecProjeto/tree/Fiat-Uno) · [Front-end](https://github.com/4dsm2026/frontend_fatecProjeto/tree/Fiat-Uno)
+🔗 [Organização no GitHub](https://github.com/4dsm2026) · [Documentação do Projeto](https://4dsm2026.github.io/docs_fatecProjeto/) · [Back-end](https://github.com/4dsm2026/backend_fatecProjeto) · [Front-end](https://github.com/4dsm2026/frontend_fatecProjeto)
 
-### VitaLife — TCC (ETEC)
-Aplicação web completa com back-end em PHP + MySQL e front-end responsivo em HTML, CSS e JavaScript.
+### VitaLife — Sistema Web de Telemedicina (TCC — ETEC Uirapuru)
+Plataforma web desenvolvida em equipe para clínicas particulares, reunindo agendamento de consultas, prontuário eletrônico e comunicação entre médicos, pacientes e gestores.
+
+- **Minha atuação:** programação **back-end em PHP** com implementação dos **CRUDs** e integração com **MySQL**, além de participação na elaboração de diagramas UML e testes da aplicação.
+
+🔗 [Repositório VitaLife](https://github.com/MDAS-3510/VitaLife)
 
 ---
 
